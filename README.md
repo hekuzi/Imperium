@@ -1,9 +1,3 @@
-************************************************
-Imperium (base) - Copyright (c) 2026 hekuzi
-Free to use and change with credit
-See LICENSE.txt *
-************************************************
-
 # Imperium
 
 A Black Ops 3 Zombies mod menu base that looks like Windows File Explorer.
