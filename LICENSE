@@ -1,21 +1,61 @@
-MIT License
+IMPERIUM MENU BASE LICENSE
 
 Copyright (c) 2026 hekuzi
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. WHAT YOU CAN DO
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+You may use, copy, change and share Imperium, in whole or in part, and
+build your own menu from it, as long as you follow the terms below.
+
+
+2. CREDIT
+
+If you share Imperium, or anything that contains or is based on its code,
+you must:
+
+  a) Credit hekuzi as the creator of the Imperium menu base. The credit
+     must be easy to find in the menu itself, or on the page or post where
+     you share it. For example:
+
+         Based on the Imperium menu base by hekuzi
+
+  b) Include a copy of this license, and keep any copyright and credit
+     notices that are in the source files.
+
+This applies even if you rename the menu, change how it looks, or use only
+a substantial part of the code.
+
+
+3. CHANGED VERSIONS
+
+If you share a changed version, you must say that you changed it. You may
+credit yourself for your own changes, but you may not:
+
+  a) claim that you made the original Imperium menu base, or
+  b) suggest that hekuzi made, approved or supports your version.
+
+
+4. LOSING PERMISSION
+
+If you break these terms, your permission to use Imperium under this license
+ends. It is restored if you fix the problem within 14 days of being told
+about it.
+
+
+5. NO WARRANTY
+
+Imperium is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and noninfringement. To the fullest extent the law
+allows, hekuzi is not liable for any claim, damages or other liability
+arising from Imperium or its use, including crashes, lost data, or account
+bans or other penalties.
+
+
+6. THIRD-PARTY RIGHTS
+
+This license covers only the original Imperium code. Call of Duty: Black
+Ops III and its related names and content belong to their respective owners.
+Imperium is an unofficial fan project and is not affiliated with or endorsed
+by Activision, Treyarch or the makers of Infinity Loader.
