@@ -73,10 +73,8 @@ To switch modes, open `System` and select `Controls.cfg`. Search needs the point
 
 A **fast restart removes the menu**. You can either:
 
-- open `System` and click `RestartMap.bat` twice, which reloads the whole map, or
-- inject the menu again.
-
-If the menu doesn't come back after `RestartMap.bat`, inject it again.
+- Open `System` and click `RestartMap.bat` twice, which reloads the whole map.
+- If the menu doesn't come back after `RestartMap.bat`, inject it again.
 
 ## Troubleshooting
 
