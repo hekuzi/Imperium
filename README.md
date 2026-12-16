@@ -117,6 +117,6 @@ Only use Imperium in solo or private matches with people who are fine with mods.
 
 ## License
 
-See LICENSE for the full terms.
+See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 Imperium is an unofficial fan project. It is not affiliated with or endorsed by Activision, Treyarch or Infinity Loader.
